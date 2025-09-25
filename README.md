@@ -1,5 +1,5 @@
 # Visual-Effects-and-Computer-Graphics
-#!/bin/bash
+
 # A simple script to create the directory structure and files for the Maya VFX Practicals repository.
 # Run in your terminal with: bash setup_repository.sh
 
